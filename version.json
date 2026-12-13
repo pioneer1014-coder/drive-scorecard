@@ -1,0 +1,6 @@
+{
+  "web": 2,
+  "minApk": 2,
+  "files": ["index.html", "xlsx.full.min.js"],
+  "apk": { "code": 2, "name": "1.1", "file": "drive-scorecard.apk", "note": "자동 업데이트 지원" }
+}
